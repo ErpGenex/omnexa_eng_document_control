@@ -1,21 +1,38 @@
 {
-	"charts": [],
-	"content": "[{\"id\":\"dc-h\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Document Control</b></span>\",\"col\":12}}]",
-	"doctype": "Workspace",
-	"for_user": "",
-	"hide_custom": 0,
-	"icon": "folder-normal",
-	"is_hidden": 1,
-	"label": "Document Control",
-	"links": [],
-	"module": "Omnexa Eng Document Control",
-	"name": "Document Control",
-	"public": 0,
-	"roles": [
-		{"role": "System Manager"},
-		{"role": "Company Admin"},
-		{"role": "Omnexa Document Controller"}
-	],
-	"shortcuts": [],
-	"title": "Document Control"
+ "charts": [],
+ "content": "[{\"id\": \"dc-h\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Document Control</b></span>\", \"col\": 12}}]",
+ "creation": "2026-12-05 20:30:18.826157",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "folder-normal",
+ "idx": 0,
+ "is_hidden": 1,
+ "label": "Document Control",
+ "links": [],
+ "modified": "2026-12-05 20:33:32.711591",
+ "modified_by": "Administrator",
+ "module": "Omnexa Eng Document Control",
+ "name": "Document Control",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "Engineering & Projects",
+ "public": 0,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Company Admin"
+  },
+  {
+   "role": "Omnexa Document Controller"
+  }
+ ],
+ "sequence_id": 5.03,
+ "shortcuts": [],
+ "title": "Document Control"
 }
