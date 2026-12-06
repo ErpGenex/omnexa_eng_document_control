@@ -23,13 +23,13 @@
  "quick_lists": [],
  "roles": [
   {
-   "role": "System Manager"
-  },
-  {
    "role": "Company Admin"
   },
   {
    "role": "Omnexa Document Controller"
+  },
+  {
+   "role": "System Manager"
   }
  ],
  "sequence_id": 5.03,
