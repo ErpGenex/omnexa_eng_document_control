@@ -25,6 +25,13 @@ def _bootstrap():
 
 def _hide_document_control_workspace():
 	"""Legacy engineering workspace — superseded by omnexa_edms Electronic Archive."""
+	try:
+		from omnexa_core.omnexa_core.sidebar_freeze import sidebar_freeze_active
+
+		if sidebar_freeze_active():
+			return
+	except Exception:
+		pass
 	if not frappe.db.exists("Workspace", "Document Control"):
 		return
 	frappe.db.set_value("Workspace", "Document Control", "public", 0, update_modified=False)
