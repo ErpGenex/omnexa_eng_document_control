@@ -18,6 +18,7 @@
   "source_app",
   "section_scope",
   "company",
+  "activity",
   "branch",
   "department",
   "section_dates",
@@ -126,6 +127,15 @@
    "in_list_view": 1,
    "hidden": 1,
    "read_only": 1
+  },
+  {
+   "fieldname": "activity",
+   "fieldtype": "Link",
+   "options": "Activity",
+   "label": "Activity",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "description": "Owning business activity (org scope)."
   },
   {
    "fieldname": "branch",
