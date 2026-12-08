@@ -2,6 +2,7 @@ Accounting,المحاسبة
 Accounts Payable,الذمم الدائنة
 Accounts Receivable,الذمم المدينة
 Actions,إجراءات
+Activity,النشاط
 Administrator,المسؤول
 Agriculture,الزراعة
 AI & Intelligence,الذكاء الاصطناعي والتحليلات
@@ -62,6 +63,7 @@ Correspondence,Correspondence
 Cost Center,مركز التكلفة
 Country,الدولة
 Create,إنشاء
+Create or review your first **Omnexa Document Register** record from this workspace.,أنشئ أو راجع أول سجل **سجل Omnexa مستند** من مساحة العمل هذه.
 Credit Engine,محرك الائتمان
 Credit Risk,مخاطر الائتمان
 CRM,إدارة العملاء
@@ -87,11 +89,11 @@ Documents,المستندات
 Documents & Integration,المستندات والتكامل
 DRAFT,مسودة
 Draft,مسودة
-Drawing,Drawing
+Drawing,رسم
 E-Invoice,الفاتورة الإلكترونية
 Edit,تعديل
 Education,التعليم
-Enable Vertical Registry Sync,Enable Vertical Registry Sync
+Enable Vertical Registry Sync,تفعيل Vertical سجل مزامنة
 Engineering,هندسة
 Engineering Consulting,الاستشارات الهندسية
 Erpgenex Property Mgmt,إدارة العقارات
@@ -122,6 +124,7 @@ Form,نموذج
 Further,المزيد
 General Ledger,دفتر الأستاذ العام
 Generic,Generic
+Get started with Omnexa Document Register,سجل ابدأ بـ Omnexa مستند
 GL Account,حساب GL
 Global Defaults,الإعدادات العامة
 Governance,الحوكمة
@@ -146,6 +149,7 @@ Inventory Reorder Needed,أصناف تحتاج إعادة طلب
 Inventory Stock Items,أصناف المخزون
 Item,الصنف
 Journal Entry,قيد يومية
+Jump to the **Executive Dashboard** page.,انتقل إلى صفحة **لوحة المدير التنفيذية**.
 Land & project charter,الأرض وميثاق المشروع
 Land Parcel,قطعة أرض
 Language,اللغة
@@ -179,16 +183,17 @@ Omnexa Document Controller,Omnexa Document Controller
 Omnexa Document Register,Omnexa المستند سجل
 Omnexa Document Register Register,Omnexa المستند سجل سجل
 Omnexa Document Registry Index,Omnexa مستند سجل مؤشر
-Omnexa Eng Document Control Activity Register,Omnexa Eng Document Control Activity Register
-Omnexa Eng Document Control Compliance Snapshot,Omnexa Eng Document Control Compliance Snapshot
-Omnexa Eng Document Control Document Summary,Omnexa Eng Document Control Document Summary
-Omnexa Eng Document Control Status Overview,Omnexa Eng Document Control Status Overview
+Omnexa Eng Document Control Activity Register,سجل Omnexa Eng مستند التحكم النشاط
+Omnexa Eng Document Control Compliance Snapshot,Omnexa Eng مستند التحكم امتثال لقطة
+Omnexa Eng Document Control Document Summary,ملخص Omnexa Eng مستند التحكم مستند
+Omnexa Eng Document Control Status Overview,Omnexa Eng مستند التحكم الحالة نظرة عامة
 Omnexa Marketplace Settings,إعدادات سوق Omnexa
 Omnexa Purchase Settings,إعدادات مشتريات Omnexa
 Omnexa Sales Settings,إعدادات مبيعات Omnexa
 Omnexa Settings,إعدادات Omnexa
 Omnexa Stock Settings,إعدادات مخزون Omnexa
 Open,مفتوح
+Open Executive Dashboard,لوحة فتح تنفيذي
 Open report Compliance Exceptions Dashboard,فتح تقرير لوحة استثناءات الامتثال
 Operating Scenarios,سيناريوهات التشغيل
 Operational Risk,المخاطر التشغيلية
@@ -197,6 +202,7 @@ Other,أخرى
 Overdue,متأخر
 Owner reporting & trust accounting,تقارير الملاك والحسابات الائتمانية
 Owner Statement,كشف حساب المالك
+Owning business activity (org scope).,Owning أعمال نشاط (منظمة نطاق).
 Payment Entry,سند قبض/صرف
 Payment Plan Item,بند خطة السداد
 PENDING,قيد الانتظار
@@ -230,10 +236,10 @@ Property Management,إدارة العقارات
 Property Sales Booking Register,سجل حجوزات البيع
 Property Sales Lead,عميل مبيعات عقارية
 Public,عام
-Published,Published
+Published,منشور
 Purchase Invoice,فاتورة شراء
 Purchase Register,سجل المشتريات
-QR Payload,QR Payload
+QR Payload,QR حمولة
 RE BOQ,جدول كميات التطوير
 RE Development,التطوير العقاري
 RE Handover Package,حزمة التسليم
@@ -263,11 +269,12 @@ Report,تقرير
 Reservation register,سجل الحجوزات
 Reservations & unit holds,الحجوزات وحجز الوحدات
 Restaurant,المطاعم
-Restricted,مقيد
+Restricted,مقيّد
 Retention,احتفاظ
 Retention Until,احتفاظ حتى
 "Return here for shortcuts, charts, and lists for **Audit & Compliance**.",ارجع هنا للاختصارات والمخططات والقوائم لـ **التدقيق والامتثال**.
 "Return here for shortcuts, charts, and lists for **Core ERP**.",ارجع هنا للاختصارات والمخططات والقوائم لـ **ERP الأساسي**.
+"Return here for shortcuts, charts, and lists for **Document Control**.",ارجع هنا للاختصارات والمخططات والقوائم لـ **ضبط المستندات**.
 Revision,مراجعة
 Sales Booking,حجز بيع
 Sales booking register,سجل حجوزات البيع
@@ -284,13 +291,13 @@ Sell,المبيعات
 Services,الخدمات
 Settings,الإعدادات
 Shortcut,اختصار
-Show Applied Filters on Print,Show Applied Filters on Print
+Show Applied Filters on Print,عرض Applied المرشحات في طباعة
 Show QR Code on Print,عرض QR الرمز في طباعة
 SME Microfinance,التمويل متناهي الصغر
 SME Retail Finance,تمويل المنشآت والتجزئة
 Source,المصدر
 Source App,المصدر تطبيق
-Source DocType,Source Doc Type
+Source DocType,نوع المصدر Doc
 Source Document,المصدر مستند
 Source Link,المصدر رابط
 Specification,مواصفة
